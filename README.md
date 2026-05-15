@@ -60,9 +60,7 @@ python VirtualNotepad.py
 ├── DragAndDrop.py             # Drag and drop using hand gestures
 ├── Pause.py                   # Screen pause on 4+ fingers
 ├── MnistModel.ipynb           # CNN training notebook for digit recognition
-├── cnnmodel                   # Google Drive link to saved model weights
 ├── headerImages/              # UI header images for the canvas toolbar
-└── notebooks/                 # ML learning notebooks (Assignments 1–3)
 ```
 
 ---
